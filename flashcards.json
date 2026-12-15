@@ -1,0 +1,2502 @@
+[
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Ökonomisches Prinzip",
+    "back": "Mit gegebenen Mitteln den größten Ertrag erzielen (Maximalprinzip) oder ein gegebenes Ziel mit dem geringsten Mitteleinsatz erreichen (Minimalprinzip)."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Bedürfnis, Bedarf und Nachfrage: Unterschied",
+    "back": "Bedürfnis ist ein empfundener Mangel. Bedarf ist das mit Kaufkraft verbundene Bedürfnis. Nachfrage ist der am Markt tatsächlich geäußerte Kaufwunsch."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Opportunitätskosten",
+    "back": "Der Nutzen der besten nicht gewählten Alternative, auf den man bei einer Entscheidung verzichtet."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Produktionsfaktoren der VWL",
+    "back": "Boden, Arbeit und Kapital, in modernen Ansätzen ergänzt um Wissen (Humankapital)."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Merkmale der Zentralverwaltungswirtschaft",
+    "back": "Zentrale Planung von Produktion und Verteilung, administrative Preise, Staatseigentum an Produktionsmitteln."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Soziale Marktwirtschaft",
+    "back": "Wettbewerbsmärkte und Privateigentum, verbunden mit sozialem Ausgleich und einem staatlichen Ordnungsrahmen (Müller-Armack, Erhard)."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Subsidiaritätsprinzip",
+    "back": "Die größere Einheit, zum Beispiel der Staat, greift erst ein, wenn Einzelne oder kleinere Gemeinschaften eine Aufgabe nicht selbst lösen können."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Preisfunktionen im Markt",
+    "back": "Signal-, Lenkungs-(Allokations-), Ausgleichs- und Anreizfunktion: Der Preis zeigt Knappheit, lenkt Ressourcen und räumt den Markt."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Gleichgewichtspreis",
+    "back": "Der Preis, bei dem angebotene und nachgefragte Menge übereinstimmen und der Markt geräumt wird."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Mindestpreis: Wirkung",
+    "back": "Liegt er über dem Gleichgewichtspreis, entsteht ein Angebotsüberhang (zum Beispiel Agrarüberschüsse)."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Höchstpreis: Wirkung",
+    "back": "Liegt er unter dem Gleichgewichtspreis, entsteht ein Nachfrageüberhang, zum Beispiel Wohnungsknappheit bei Mietpreisbremsen."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Preiselastizität der Nachfrage",
+    "back": "Prozentuale Mengenänderung geteilt durch prozentuale Preisänderung. Betrag über 1 bedeutet elastisch, unter 1 unelastisch."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Kreuzpreiselastizität",
+    "back": "Misst, wie die Nachfrage nach Gut A auf den Preis von Gut B reagiert. Positiv bei Substituten, negativ bei Komplementen."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Einkommenselastizität",
+    "back": "Prozentuale Mengenänderung geteilt durch prozentuale Einkommensänderung. Negativ bei inferioren, über 1 bei superioren Gütern."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Substitute und Komplemente",
+    "back": "Substitute ersetzen sich (Butter, Margarine), Komplemente ergänzen sich (Drucker, Patrone)."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Bedingungen des vollkommenen Marktes",
+    "back": "Homogene Güter, keine Präferenzen, vollständige Markttransparenz und unendlich schnelle Reaktion der Marktteilnehmer."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Vollkommenes Polypol",
+    "back": "Viele kleine Anbieter und Nachfrager auf einem vollkommenen Markt. Der Anbieter ist Preisnehmer und Mengenanpasser."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Angebotsmonopol",
+    "back": "Ein Anbieter steht vielen Nachfragern gegenüber und kann Preis oder Menge setzen (Preissetzer)."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Angebotsoligopol",
+    "back": "Wenige Anbieter, die einander beobachten. Typisch sind Preisführerschaft, Parallelverhalten und Kartellneigung."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Cournotscher Punkt",
+    "back": "Gewinnmaximum des Monopolisten bei Grenzerlös gleich Grenzkosten. Der Preis wird an der Nachfragekurve abgelesen."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Preisdifferenzierung",
+    "back": "Unterschiedliche Preise für dieselbe Leistung nach Zeit, Ort oder Käufergruppe, um Zahlungsbereitschaften abzuschöpfen."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "§ 1 GWB",
+    "back": "Verbot wettbewerbsbeschränkender Vereinbarungen zwischen Unternehmen, zum Beispiel Preis-, Quoten- und Gebietsabsprachen (Kartellverbot)."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Marktbeherrschung nach § 18 GWB",
+    "back": "Für ein Einzelunternehmen wird sie ab einem Marktanteil von 40 Prozent vermutet. Die Vermutung ist widerlegbar."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Herfindahl-Hirschman-Index",
+    "back": "Summe der quadrierten Marktanteile aller Anbieter in Prozent. Ein höherer Wert bedeutet höhere Konzentration."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Gossensches Gesetz",
+    "back": "Der Grenznutzen jeder weiteren Einheit eines Gutes nimmt mit zunehmender Menge ab."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Kollektive (öffentliche) Güter",
+    "back": "Nicht ausschließbar und nicht rivalisierend im Konsum. Es drohen Trittbrettfahrer, daher stellt meist der Staat sie bereit."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Externer Effekt",
+    "back": "Kosten oder Nutzen bei Dritten, die der Verursacher nicht im Preis berücksichtigt. Lösung: Internalisierung, etwa durch Abgaben."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Veblen- und Giffen-Effekt",
+    "back": "Veblen: Nachfrage steigt trotz höheren Preises (Prestige). Giffen: Nachfrage nach einem Grundnahrungsmittel steigt bei Preisanstieg."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Konsumentenrente",
+    "back": "Differenz zwischen dem, was Käufer maximal zu zahlen bereit wären, und dem tatsächlich gezahlten Marktpreis."
+  },
+  {
+    "domain": "vwl_markt_preis",
+    "front": "Kurzfristige und langfristige Preisuntergrenze",
+    "back": "Kurzfristig sind es die variablen Stückkosten (Betriebsminimum), langfristig die gesamten Stückkosten (Betriebsoptimum)."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Magisches Viereck",
+    "back": "Vier Ziele nach § 1 StWG: Preisniveaustabilität, hoher Beschäftigungsstand, außenwirtschaftliches Gleichgewicht, stetiges und angemessenes Wachstum."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Magisches Sechseck",
+    "back": "Das magische Viereck, ergänzt um gerechte Einkommens- und Vermögensverteilung sowie Umweltschutz."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Antizyklische Fiskalpolitik",
+    "back": "Der Staat stützt die Nachfrage im Abschwung (mehr Ausgaben, weniger Steuern) und dämpft sie im Boom."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Fiskalpolitik versus Geldpolitik",
+    "back": "Fiskalpolitik gestaltet Staatsausgaben und Steuern. Geldpolitik steuert Geldmenge und Zinsen durch die Zentralbank."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Vorrangiges Ziel der EZB",
+    "back": "Preisstabilität im Euroraum (Art. 127 AEUV). Die EZB strebt mittelfristig 2 Prozent Inflation an."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Wirkung einer Leitzinserhöhung",
+    "back": "Kredite verteuern sich, Investitionen und Konsum werden gedämpft, der Preisdruck lässt tendenziell nach."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Einlagefazilität",
+    "back": "Banken können überschüssige Liquidität über Nacht bei der Zentralbank anlegen. Der Zins bildet eine Untergrenze am Geldmarkt."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Vier Grundfreiheiten des Binnenmarkts",
+    "back": "Freier Verkehr von Waren, Personen, Dienstleistungen und Kapital."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Zollunion",
+    "back": "Freihandel im Inneren und gemeinsamer Außenzoll gegenüber Drittländern."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Freihandelszone",
+    "back": "Zollfreier Handel im Inneren, aber jedes Mitglied behält seine eigenen Zölle gegenüber Drittländern."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Maastricht-Kriterien (Finanzen)",
+    "back": "Haushaltsdefizit höchstens 3 Prozent und Schuldenstand höchstens 60 Prozent des BIP."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Maastricht-Kriterien (weitere)",
+    "back": "Preisstabilität, Konvergenz der langfristigen Zinsen und Wechselkursstabilität."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Initiativrecht in der EU",
+    "back": "Es liegt in der Regel bei der Europäischen Kommission. Parlament und Rat beschließen die Rechtsakte."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Aufgabe des EuGH",
+    "back": "Sicherung der Auslegung und einheitlichen Anwendung des Unionsrechts."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Einführung des Euro",
+    "back": "Die gemeinsame Währung wurde 1999 als Buchgeld und 2002 als Bargeld eingeführt. Deutschland ist Gründungsmitglied des Euroraums."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Verordnung versus Richtlinie",
+    "back": "Die Verordnung gilt unmittelbar in allen Mitgliedstaaten. Die Richtlinie gibt ein Ziel vor und muss national umgesetzt werden."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "WTO und Meistbegünstigung",
+    "back": "Handelsvorteile für einen Partner müssen allen Mitgliedern gewährt werden. Die WTO hat ihren Sitz in Genf."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Aufgabe des IWF",
+    "back": "Sicherung der Währungsstabilität und Kredite an Mitglieder bei Zahlungsbilanzproblemen, meist an Auflagen gebunden."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Aufgabe der Weltbank",
+    "back": "Finanzierung von Entwicklungsprojekten und Armutsbekämpfung in Entwicklungsländern."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Europäischer Stabilitätsmechanismus",
+    "back": "Rettungsschirm für Euro-Staaten, der Kredite gegen Reformauflagen vergibt. Sitz ist Luxemburg."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Bestandteile der Leistungsbilanz",
+    "back": "Handelsbilanz, Dienstleistungsbilanz, Primäreinkommen und Sekundäreinkommen."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Komparativer Kostenvorteil",
+    "back": "Nach Ricardo lohnt Spezialisierung auf Güter mit dem geringsten relativen Kostennachteil, auch bei absoluten Vorteilen eines Partners."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Tarifäre versus nichttarifäre Handelshemmnisse",
+    "back": "Tarifär sind Zölle. Nichttarifär sind etwa Importquoten, technische Normen oder aufwendige Verwaltungsverfahren."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Wirkung einer Euro-Abwertung",
+    "back": "Exporte werden im Ausland billiger, Importe teurer. Die preisliche Wettbewerbsfähigkeit der Exporteure verbessert sich tendenziell."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Stagflation",
+    "back": "Gleichzeitige Stagnation oder Rezession und hohe Inflation, ein Fall, der der einfachen Phillips-Kurve widerspricht."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Terms of Trade",
+    "back": "Verhältnis von Exportpreisindex zu Importpreisindex. Steigt es, erhält ein Land für dieselbe Exportmenge mehr Importgüter."
+  },
+  {
+    "domain": "wirtschaftspolitik_eu_international",
+    "front": "Fusionskontrolle und Kartellverbot",
+    "back": "Das Bundeskartellamt prüft Zusammenschlüsse (GWB). Kartelle sind nach § 1 GWB und Art. 101 AEUV grundsätzlich verboten."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Harte und weiche Standortfaktoren",
+    "back": "Harte Faktoren sind messbar (Kosten, Steuern, Verkehrsanbindung), weiche wirken indirekt (Image, Lebensqualität, Verwaltungsklima)."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Materialorientierter Standort",
+    "back": "Wird bei starkem Gewichtsverlust des Rohstoffs und hohen Transportkosten gewählt, weil dann nur das leichtere Produkt transportiert wird."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Absatzorientierter Standort",
+    "back": "Typisch für leicht verderbliche Güter und Dienstleistungen mit direktem Kundenkontakt, um Wege zum Kunden kurz zu halten."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Nutzwertanalyse bei der Standortwahl",
+    "back": "Kriterien werden gewichtet und bewertet, die gewichteten Punkte addiert. Der Standort mit der höchsten Summe wird bevorzugt."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Kritische Menge beim Standortvergleich",
+    "back": "Menge, bei der beide Standorte gleiche Gesamtkosten haben: (Fixkostendifferenz) geteilt durch (Differenz der variablen Stückkosten)."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Gewerbesteuer: Berechnung",
+    "back": "Gewerbeertrag mal Steuermesszahl (3,5 Prozent) ergibt den Messbetrag, mal Hebesatz der Gemeinde ergibt die Steuer."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Freibetrag bei der Gewerbesteuer",
+    "back": "Natürliche Personen und Personengesellschaften können 24.500 EUR des Gewerbeertrags abziehen, Kapitalgesellschaften nicht."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Haftung beim Einzelunternehmen",
+    "back": "Der Inhaber haftet unbeschränkt mit seinem gesamten Privatvermögen, ein Mindestkapital ist nicht erforderlich."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Haftung bei der OHG",
+    "back": "Alle Gesellschafter haften persönlich, unmittelbar, unbeschränkt und gesamtschuldnerisch."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Komplementär und Kommanditist",
+    "back": "Der Komplementär haftet unbeschränkt und führt die Geschäfte. Der Kommanditist haftet nur bis zur Haftsumme und führt nicht."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "GmbH: Mindeststammkapital",
+    "back": "25.000 EUR. Bei der Gründung sind mindestens 12.500 EUR einzuzahlen. Der Vertrag braucht notarielle Beurkundung."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Entstehung der GmbH",
+    "back": "Erst mit der Eintragung ins Handelsregister (§ 11 GmbHG). Davor besteht die Vor-GmbH."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Unternehmergesellschaft (haftungsbeschränkt)",
+    "back": "Variante der GmbH mit Stammkapital ab 1 EUR. Ein Viertel des Jahresüberschusses muss in die gesetzliche Rücklage."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Mindestgrundkapital der AG",
+    "back": "50.000 EUR. Organe sind Vorstand, Aufsichtsrat und Hauptversammlung."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Aufgabenverteilung in der AG",
+    "back": "Der Vorstand leitet, der Aufsichtsrat bestellt und überwacht den Vorstand, die Hauptversammlung entscheidet über Grundlagen."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Stellung des GmbH-Geschäftsführers",
+    "back": "Er vertritt die GmbH, ist aber an Weisungen der Gesellschafterversammlung gebunden."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "GmbH & Co. KG",
+    "back": "Personengesellschaft, deren Komplementär eine GmbH ist. Dadurch haftet faktisch nur das GmbH-Vermögen."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Genossenschaft",
+    "back": "Mindestens drei Mitglieder, Förderzweck, Prinzip ein Mitglied eine Stimme (Kopfstimmrecht)."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Partnerschaftsgesellschaft",
+    "back": "Zusammenschluss von Angehörigen freier Berufe, etwa Ärzten oder Rechtsanwälten, zur gemeinsamen Berufsausübung."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Stille Gesellschaft",
+    "back": "Einlage in ein fremdes Unternehmen. Der stille Gesellschafter tritt nach außen nicht auf und ist am Gewinn beteiligt."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Kaufmannsarten nach HGB",
+    "back": "Istkaufmann (§ 1), Kannkaufmann (§ 2), Formkaufmann (§ 6, kraft Rechtsform, etwa GmbH, AG)."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Handelsregister Abteilung A und B",
+    "back": "Abteilung A: Einzelkaufleute und Personengesellschaften. Abteilung B: Kapitalgesellschaften."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Besteuerung von Kapital- und Personengesellschaften",
+    "back": "Kapitalgesellschaften zahlen 15 Prozent Körperschaftsteuer, Personengesellschaften werden über die Einkommensteuer der Gesellschafter erfasst."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Formalziel und Sachziel",
+    "back": "Formalziele geben Erfolgskriterien an (Gewinn, Rentabilität, Liquidität). Sachziele beschreiben Art und Menge der Leistung."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Zielbeziehungen",
+    "back": "komplementär (Zielharmonie), konkurrierend (Zielkonflikt) und indifferent (Zielneutralität)."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Shareholder und Stakeholder",
+    "back": "Shareholder sind die Anteilseigner. Stakeholder sind alle Anspruchsgruppen mit Interesse am Unternehmen, zum Beispiel Beschäftigte und Kunden."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Drei Säulen der Nachhaltigkeit",
+    "back": "Ökonomie, Ökologie und Soziales (Brundtland-Bericht 1987)."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Betriebsrat: Wahlvoraussetzung",
+    "back": "Mindestens fünf ständige wahlberechtigte Arbeitnehmer, von denen drei wählbar sind (§ 1 BetrVG)."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "Mitbestimmung im Aufsichtsrat",
+    "back": "Ab über 500 Arbeitnehmern ein Drittel Arbeitnehmervertreter, ab über 2.000 paritätisch besetzt."
+  },
+  {
+    "domain": "standort_rechtsform_unternehmensziele",
+    "front": "McGregors Theorie X und Y",
+    "back": "Theorie X unterstellt Arbeitsunlust und Kontrollbedarf, Theorie Y Leistungsbereitschaft und Verantwortungsfreude."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Belegprinzip",
+    "back": "Keine Buchung ohne Beleg: Jeder Geschäftsvorfall muss durch einen Beleg nachweisbar sein."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Aufbewahrungsfrist Buchungsbelege (§ 147 AO)",
+    "back": "8 Jahre seit der Neufassung durch das Bürokratieentlastungsgesetz IV; Bücher und Jahresabschlüsse 10 Jahre, Handelsbriefe 6 Jahre."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Imparitätsprinzip",
+    "back": "Nicht realisierte Verluste werden berücksichtigt, nicht realisierte Gewinne dagegen nicht."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Realisationsprinzip",
+    "back": "Gewinne dürfen erst ausgewiesen werden, wenn sie durch Leistung und Gefahrenübergang realisiert sind."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Gemildertes Niederstwertprinzip",
+    "back": "Im Anlagevermögen: Abschreibung auf den niedrigeren Wert bei voraussichtlich dauernder Wertminderung; bei Finanzanlagen auch bei vorübergehender (Wahlrecht)."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Strenges Niederstwertprinzip",
+    "back": "Im Umlaufvermögen ist stets der niedrigere Börsen- oder Marktwert anzusetzen, auch bei nur vorübergehender Wertminderung."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Obergrenze der Bewertung nach § 253 Abs. 1 HGB",
+    "back": "Die Anschaffungs- oder Herstellungskosten, gegebenenfalls vermindert um planmäßige Abschreibungen."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Wertaufholungsgebot",
+    "back": "Entfällt der Grund einer außerplanmäßigen Abschreibung, ist bis höchstens zu den fortgeführten Anschaffungs- oder Herstellungskosten zuzuschreiben; ausgenommen ist der Geschäfts- oder Firmenwert."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Anschaffungskosten (§ 255 Abs. 1 HGB)",
+    "back": "Kaufpreis plus Anschaffungsnebenkosten, minus Anschaffungspreisminderungen wie Rabatt und Skonto."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Untergrenze der Herstellungskosten",
+    "back": "Einzelkosten sowie angemessene Material- und Fertigungsgemeinkosten und fertigungsbedingte Abschreibungen; Vertriebskosten sind ausgeschlossen."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Aktivierungswahlrecht für Entwicklungskosten",
+    "back": "Selbst geschaffene immaterielle Vermögensgegenstände des Anlagevermögens dürfen aktiviert werden; Forschungskosten nicht."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Aktivierungsverbot nach § 248 Abs. 2 HGB",
+    "back": "Selbst geschaffene Marken, Drucktitel, Verlagsrechte, Kundenlisten und vergleichbare Posten dürfen nicht aktiviert werden."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Geschäfts- oder Firmenwert",
+    "back": "Differenz zwischen Kaufpreis und Zeitwert der Vermögensgegenstände abzüglich Schulden bei einer Übernahme; aktivierungspflichtig und planmäßig abzuschreiben."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Größenklassen nach § 267 HGB",
+    "back": "Klein, mittelgroß und groß; maßgeblich ist das Überschreiten von jeweils zwei der drei Merkmale Bilanzsumme, Umsatzerlöse und Arbeitnehmerzahl."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Prüfungspflicht für Jahresabschlüsse",
+    "back": "Mittelgroße und große Kapitalgesellschaften müssen Jahresabschluss und Lagebericht prüfen lassen (§ 316 HGB); kleine sind befreit."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Gliederung des Umlaufvermögens nach § 266 HGB",
+    "back": "Vorräte, Forderungen und sonstige Vermögensgegenstände, Wertpapiere, flüssige Mittel; geordnet nach zunehmender Liquidität."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Rückstellung",
+    "back": "Passivposten für Verpflichtungen, die dem Grunde oder der Höhe nach ungewiss sind (§ 249 HGB), zum Beispiel Prozess- und Gewährleistungsrisiken."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Drohverlustrückstellung",
+    "back": "Wird für negative Erfolgsbeiträge aus schwebenden Geschäften gebildet, zum Beispiel bei einem Einkauf über Marktpreis."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Abzinsung von Rückstellungen",
+    "back": "Bei Restlaufzeit über einem Jahr mit dem Durchschnittszins der letzten sieben Jahre, bei Altersversorgung der letzten zehn Jahre."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Aufwandsrückstellung",
+    "back": "Rückstellung ohne Außenverpflichtung; im HGB grundsätzlich unzulässig, Ausnahme: Instandhaltung, die innerhalb von drei Monaten nachgeholt wird."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Aktiver Rechnungsabgrenzungsposten",
+    "back": "Ausgaben vor dem Stichtag, die Aufwand für eine bestimmte Zeit nach dem Stichtag darstellen, zum Beispiel vorausbezahlte Versicherungsprämie."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Passiver Rechnungsabgrenzungsposten",
+    "back": "Einnahmen vor dem Stichtag, die Ertrag für eine bestimmte Zeit danach darstellen, zum Beispiel im Voraus erhaltene Miete."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Disagio",
+    "back": "Unterschiedsbetrag zwischen Rückzahlungs- und Auszahlungsbetrag eines Darlehens; darf aktiviert und über die Laufzeit verteilt werden."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Wertaufhellende Tatsache",
+    "back": "Ein Ereignis nach dem Stichtag, das eine bereits am Stichtag bestehende Lage aufklärt; wird bis zur Bilanzaufstellung berücksichtigt."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Saldierungsverbot (§ 246 Abs. 2 HGB)",
+    "back": "Aktiv- und Passivposten sowie Aufwendungen und Erträge dürfen nicht miteinander verrechnet werden."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Bilanzidentität",
+    "back": "Die Werte der Eröffnungsbilanz stimmen mit denen der Schlussbilanz des Vorjahres überein."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Aktivtausch",
+    "back": "Zwei Aktivposten verändern sich gegenläufig um denselben Betrag; die Bilanzsumme bleibt gleich."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Aktiv-Passiv-Mehrung",
+    "back": "Aktiv- und Passivseite wachsen gleichzeitig, die Bilanzsumme steigt, zum Beispiel beim Wareneinkauf auf Ziel."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Umsatzsteuer-Zahllast",
+    "back": "Umsatzsteuer minus abziehbare Vorsteuer; ist das Ergebnis positiv, ist es an das Finanzamt abzuführen."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Ist-Versteuerung",
+    "back": "Die Umsatzsteuer entsteht erst mit der Vereinnahmung des Entgelts, nicht schon mit der Leistungsausführung."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Reverse-Charge-Verfahren (§ 13b UStG)",
+    "back": "Der Leistungsempfänger schuldet die Umsatzsteuer, etwa bei Bauleistungen an Unternehmer."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Gewinn durch Eigenkapitalvergleich",
+    "back": "Eigenkapital Ende minus Eigenkapital Anfang plus Entnahmen minus Einlagen."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Wareneinsatz",
+    "back": "Anfangsbestand plus Zukäufe minus Schlussbestand."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Gesamtkostenverfahren",
+    "back": "GuV-Gliederung nach Aufwandsarten; enthält Bestandsveränderungen und andere aktivierte Eigenleistungen."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Umsatzkostenverfahren",
+    "back": "GuV-Gliederung nach Funktionsbereichen; den Umsatzerlösen werden die Herstellungskosten der verkauften Leistungen gegenübergestellt."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Sammelposten nach § 6 Abs. 2a EStG",
+    "back": "Wirtschaftsgüter von mehr als 250 bis 1.000 EUR werden gebündelt und gleichmäßig über fünf Jahre abgeschrieben."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Geringwertige Wirtschaftsgüter",
+    "back": "Bis 800 EUR netto dürfen bewegliche, selbständig nutzbare Wirtschaftsgüter im Anschaffungsjahr sofort abgeschrieben werden."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Latente Steuern (§ 274 HGB)",
+    "back": "Passive latente Steuern sind anzusetzen, für aktive latente Steuern besteht ein Wahlrecht."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Stichtagsprinzip",
+    "back": "Vermögen und Schulden werden zum Abschlussstichtag bewertet; wertaufhellende Erkenntnisse bis zur Aufstellung sind zu berücksichtigen."
+  },
+  {
+    "domain": "finanzbuchhaltung_bilanzierung",
+    "front": "Mindeststammkapital der GmbH",
+    "back": "25.000 EUR; das Mindestgrundkapital einer AG beträgt 50.000 EUR."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Eigenkapitalquote: Formel und Aussage",
+    "back": "Eigenkapital durch Gesamtkapital mal 100. Sie zeigt die finanzielle Unabhängigkeit und Krisenfestigkeit."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Verschuldungsgrad",
+    "back": "Fremdkapital geteilt durch Eigenkapital. Je höher der Wert, desto stärker ist das Unternehmen von Gläubigern abhängig."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Anlagendeckungsgrad I",
+    "back": "Eigenkapital geteilt durch Anlagevermögen. Er soll nach der engen goldenen Bilanzregel mindestens 100 Prozent erreichen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Anlagendeckungsgrad II",
+    "back": "Eigenkapital plus langfristiges Fremdkapital geteilt durch Anlagevermögen. Richtwert: mindestens 100 Prozent."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Liquidität 1. Grades",
+    "back": "Flüssige Mittel geteilt durch kurzfristige Verbindlichkeiten. Sie wird auch Barliquidität oder Cash Ratio genannt."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Liquidität 2. Grades",
+    "back": "Flüssige Mittel plus kurzfristige Forderungen geteilt durch kurzfristige Verbindlichkeiten. Faustwert: mindestens 100 Prozent."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Liquidität 3. Grades",
+    "back": "Gesamtes Umlaufvermögen geteilt durch kurzfristige Verbindlichkeiten, auch Current Ratio genannt. Oft werden 150 bis 200 Prozent als gut angesehen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Working Capital",
+    "back": "Umlaufvermögen minus kurzfristiges Fremdkapital. Ein positiver Wert bedeutet, dass ein Teil des Umlaufvermögens langfristig finanziert ist."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Umsatzrentabilität",
+    "back": "Jahresüberschuss (oder Betriebsergebnis) geteilt durch Umsatzerlöse mal 100. Sie zeigt den Gewinnanteil je Umsatzeuro."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Eigenkapitalrentabilität",
+    "back": "Jahresüberschuss geteilt durch durchschnittliches Eigenkapital mal 100. Sie misst die Verzinsung des Kapitals der Eigner."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Gesamtkapitalrentabilität",
+    "back": "Jahresüberschuss plus Fremdkapitalzinsen geteilt durch durchschnittliches Gesamtkapital mal 100."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Leverage-Effekt",
+    "back": "Wirkung der Verschuldung auf die Eigenkapitalrentabilität. Sie steigt, solange die Gesamtkapitalrentabilität über dem Fremdkapitalzins liegt."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Leverage-Formel",
+    "back": "EKR gleich GKR plus (GKR minus Fremdkapitalzins) mal Fremdkapital durch Eigenkapital (ohne Steuern)."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "ROI im Du-Pont-Schema",
+    "back": "Return on Investment gleich Umsatzrendite mal Kapitalumschlag. So lassen sich Marge und Kapitalnutzung getrennt analysieren."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Kapitalumschlag",
+    "back": "Umsatz geteilt durch durchschnittliches Gesamtkapital. Er zeigt, wie oft das eingesetzte Kapital im Jahr durch Umsatz umgesetzt wird."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Cashflow (vereinfacht, indirekt)",
+    "back": "Jahresüberschuss plus Abschreibungen plus Zuführung zu langfristigen Rückstellungen. Er zeigt die Innenfinanzierungskraft."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Cashflow-Umsatzrate",
+    "back": "Cashflow geteilt durch Umsatz mal 100. Sie zeigt, wie viel Prozent der Erlöse als selbst erwirtschaftete Mittel bleiben."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Dynamischer Verschuldungsgrad",
+    "back": "Effektivverschuldung (Fremdkapital minus flüssige Mittel) geteilt durch Cashflow. Das Ergebnis ist die Entschuldungsdauer in Jahren."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Anlagenintensität",
+    "back": "Anlagevermögen geteilt durch Gesamtvermögen. Hohe Werte weisen auf geringe Flexibilität und hohe Fixkosten hin."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Umschlagshäufigkeit des Lagers",
+    "back": "Materialeinsatz (oder Wareneinsatz) geteilt durch durchschnittlichen Lagerbestand. 360 durch den Wert ergibt die Lagerdauer in Tagen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Debitorenziel",
+    "back": "Durchschnittliche Forderungen geteilt durch Bruttoumsatz mal 360. Es zeigt, nach wie vielen Tagen Kunden im Mittel zahlen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Goldene Bilanzregel",
+    "back": "Langfristig gebundenes Vermögen soll langfristig finanziert werden. Die Kapitalüberlassung soll der Kapitalbindung zeitlich entsprechen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Horizontale Bilanzanalyse",
+    "back": "Sie vergleicht Posten über mehrere Perioden (Zeitvergleich) und zeigt Entwicklungen und Trends."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Vertikale Bilanzanalyse",
+    "back": "Sie setzt Posten einer Bilanz ins Verhältnis zur Bilanzsumme und zeigt die Struktur zu einem Stichtag."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Bilanzaufbereitung",
+    "back": "Umgliederung der Bilanz nach Fristigkeit und Liquidität, bevor Kennzahlen berechnet werden. Dabei werden auch Bereinigungen vorgenommen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Stille Reserven",
+    "back": "Differenz zwischen niedrigerem Buchwert und höherem tatsächlichem Wert. Sie entstehen durch Unterbewertung von Aktiva oder Überbewertung von Passiva."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Window Dressing",
+    "back": "Gestaltung von Bilanzposten kurz vor dem Stichtag, um Kennzahlen und Lage günstiger erscheinen zu lassen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Drei Bereiche der Kapitalflussrechnung",
+    "back": "Laufende Geschäftstätigkeit, Investitionstätigkeit und Finanzierungstätigkeit, jeweils mit Zahlungsströmen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "EBIT und EBITDA",
+    "back": "EBIT ist das Ergebnis vor Zinsen und Steuern. EBITDA addiert zusätzlich die Abschreibungen auf Sach- und immaterielle Anlagen."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Zinsdeckungsgrad",
+    "back": "EBIT geteilt durch Zinsaufwand. Er zeigt, wie oft das operative Ergebnis die Zinsen deckt."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Bereinigung des Eigenkapitals",
+    "back": "Bei der Bilanzaufbereitung werden ausstehende Einlagen abgezogen, stille Reserven (nach Abzug latenter Steuern) hinzugerechnet und beschlossene Ausschüttungen als Verbindlichkeit umgegliedert."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Fremdkapitalquote",
+    "back": "Fremdkapital geteilt durch Gesamtkapital mal 100. Sie ist das Gegenstück der Eigenkapitalquote, beide ergeben zusammen 100 Prozent."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Bestandteile des Jahresabschlusses einer Kapitalgesellschaft",
+    "back": "Bilanz, Gewinn- und Verlustrechnung und Anhang. Mittelgroße und große Gesellschaften ergänzen einen Lagebericht."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Drei Vergleichsarten der Kennzahlenanalyse",
+    "back": "Zeitvergleich, Betriebsvergleich und Soll-Ist-Vergleich."
+  },
+  {
+    "domain": "jahresabschlussanalyse_kennzahlen",
+    "front": "Cash Conversion Cycle",
+    "back": "Lagerdauer plus Kundenziel minus Lieferantenziel. Er gibt an, wie viele Tage Kapital im Umsatzprozess gebunden ist."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Aufwand und Kosten: Unterschied",
+    "back": "Aufwand ist jeder Werteverzehr der Finanzbuchhaltung, Kosten sind nur der betrieblich bedingte, ordentliche Werteverzehr der Kostenrechnung."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Neutraler Aufwand",
+    "back": "Aufwand, der betriebsfremd, periodenfremd oder außergewöhnlich ist und deshalb nicht in die Kosten eingeht, zum Beispiel Spenden oder Steuernachzahlungen für Vorjahre."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Grundkosten",
+    "back": "Kosten, denen ein gleich hoher Aufwand in der Finanzbuchhaltung gegenübersteht (Zweckaufwand), etwa Fertigungsmaterial oder Löhne."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Zusatzkosten",
+    "back": "Kosten ohne Aufwand in der Buchhaltung, zum Beispiel kalkulatorischer Unternehmerlohn, kalkulatorische Eigenkapitalzinsen und kalkulatorische Miete."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Anderskosten",
+    "back": "Kosten, die auch als Aufwand erfasst sind, aber mit anderem Wertansatz, zum Beispiel kalkulatorische Abschreibung vom Wiederbeschaffungswert statt der bilanziellen Abschreibung."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kalkulatorische Zinsen: Berechnung",
+    "back": "Zinssatz mal betriebsnotwendiges Kapital. Davon wird das zinsfreie Abzugskapital (etwa Lieferantenkredite) abgezogen."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kalkulatorische Wagnisse",
+    "back": "Kosten für regelmäßig wiederkehrende, nicht versicherte Einzelrisiken wie Gewährleistung oder Forderungsausfall, berechnet aus dem Durchschnitt vergangener Verluste."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kalkulatorischer Unternehmerlohn",
+    "back": "Ansatz für die Arbeitsleistung des Inhabers eines Einzelunternehmens oder der Gesellschafter von Personengesellschaften, die kein Gehalt als Aufwand buchen."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Einzelkosten",
+    "back": "Kosten, die einem Kostenträger unmittelbar zugerechnet werden können, etwa Fertigungsmaterial und Fertigungslöhne."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Gemeinkosten",
+    "back": "Kosten, die mehreren Kostenträgern gemeinsam entstehen und nur über Schlüssel oder Zuschläge verteilt werden können, zum Beispiel Hallenmiete."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Sondereinzelkosten",
+    "back": "Einzelkosten, die für einen bestimmten Auftrag anfallen und nicht dem Fertigungsmaterial oder -lohn entsprechen, etwa Spezialwerkzeug (Fertigung) oder Frachtkosten (Vertrieb)."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Fixe und variable Kosten",
+    "back": "Fixe Kosten fallen unabhängig von der Ausbringungsmenge an. Variable Kosten ändern sich mit der Menge."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Fixkostendegression",
+    "back": "Mit steigender Menge verteilen sich die Fixkosten auf mehr Stück, so dass die Stückkosten sinken."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kostenremanenz",
+    "back": "Kosten sinken bei Beschäftigungsrückgang nur zeitverzögert oder gar nicht, etwa wegen Kündigungsfristen und Mietverträgen."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Sprungfixe Kosten",
+    "back": "Kosten, die bei Überschreiten einer Kapazitätsgrenze in Stufen zunehmen, zum Beispiel die Miete einer zusätzlichen Halle."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Leerkosten",
+    "back": "Der Teil der Fixkosten, der auf nicht genutzte Kapazität entfällt: Fixkosten mal (1 minus Beschäftigungsgrad)."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Nutzkosten",
+    "back": "Der Teil der Fixkosten, der auf die genutzte Kapazität entfällt: Fixkosten mal Beschäftigungsgrad."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Beschäftigungsgrad",
+    "back": "Verhältnis von tatsächlicher Ausbringung zu möglicher Kapazität, angegeben in Prozent."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Grenzkosten",
+    "back": "Zusätzliche Kosten für die Herstellung einer weiteren Einheit. Bei linearem Verlauf entsprechen sie den variablen Stückkosten."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kostenartenrechnung",
+    "back": "Erste Stufe der Kostenrechnung: Sie ermittelt, welche Kosten in welcher Höhe angefallen sind, gegliedert nach Art wie Material, Personal und Abschreibung."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kostenstellenrechnung",
+    "back": "Zweite Stufe: Sie klärt, wo die Kosten angefallen sind, und verteilt die Gemeinkosten mit dem Betriebsabrechnungsbogen auf die Kostenstellen."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kostenträgerrechnung",
+    "back": "Dritte Stufe: Sie ermittelt, wofür die Kosten angefallen sind, als Stückrechnung (Kalkulation) oder Zeitrechnung (Betriebsergebnis)."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Betriebsabrechnungsbogen (BAB)",
+    "back": "Tabelle, die Gemeinkostenarten auf Kostenstellen verteilt, Hilfsstellen umlegt und die Zuschlagssätze für die Kalkulation liefert."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Hauptkostenstelle und Hilfskostenstelle",
+    "back": "Hauptstellen erbringen Leistungen für den Markt (Material, Fertigung, Verwaltung, Vertrieb). Hilfsstellen arbeiten für andere Kostenstellen, etwa Instandhaltung oder Energie."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Anbauverfahren",
+    "back": "Einfachstes Verfahren der innerbetrieblichen Leistungsverrechnung: Hilfsstellen verrechnen nur an Hauptstellen, wechselseitige Leistungen bleiben unberücksichtigt."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Stufenleiterverfahren",
+    "back": "Hilfsstellen werden nacheinander abgerechnet, jede gibt ihre Kosten an die nachfolgenden Stellen weiter, aber nicht zurück."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Gleichungsverfahren",
+    "back": "Exaktes Verfahren, das den wechselseitigen Leistungsaustausch aller Stellen mit einem Gleichungssystem löst."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Zuschlagssatz: Formel",
+    "back": "Gemeinkosten geteilt durch Zuschlagsgrundlage mal 100. Beispiel: Materialgemeinkosten : Fertigungsmaterial."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Zuschlagsgrundlagen der Gemeinkosten",
+    "back": "Material: Fertigungsmaterial. Fertigung: Fertigungslöhne. Verwaltung und Vertrieb: Herstellkosten des Umsatzes."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Herstellkosten der Fertigung",
+    "back": "Fertigungsmaterial plus Materialgemeinkosten plus Fertigungslöhne plus Fertigungsgemeinkosten plus Sondereinzelkosten der Fertigung."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Herstellkosten des Umsatzes",
+    "back": "Herstellkosten der Fertigung plus Bestandsminderungen oder minus Bestandsmehrungen an fertigen und unfertigen Erzeugnissen."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Selbstkosten",
+    "back": "Herstellkosten des Umsatzes plus Verwaltungsgemeinkosten, Vertriebsgemeinkosten und Sondereinzelkosten des Vertriebs."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Maschinenstundensatz",
+    "back": "Maschinenabhängige Gemeinkosten (Abschreibung, Zinsen, Energie, Instandhaltung, Raum) geteilt durch die Maschinenlaufzeit. Er ist bei hoher Automatisierung genauer als ein Lohnzuschlag."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Divisionskalkulation",
+    "back": "Geeignet für Massenfertigung eines einzigen Produkts: Selbstkosten je Stück gleich Gesamtkosten durch Menge. Zweistufig trennt sie Herstellkosten und Verwaltungs- und Vertriebskosten."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Äquivalenzziffernkalkulation",
+    "back": "Für Sortenfertigung: Die Sorten erhalten Verhältniszahlen, die Mengen werden zu Recheneinheiten umgerechnet und die Kosten je Recheneinheit mit der Ziffer multipliziert."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Kuppelkalkulation",
+    "back": "Für Prozesse, bei denen mehrere Produkte zwangsläufig gemeinsam entstehen. Bei der Restwertmethode werden die Nebenprodukt-Erlöse von den Gesamtkosten abgezogen."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Zuschlagskalkulation",
+    "back": "Für Einzel- und Serienfertigung: Einzelkosten werden direkt zugerechnet, Gemeinkosten über Zuschlagssätze."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Normalkosten und Über-/Unterdeckung",
+    "back": "Normalkosten arbeiten mit Durchschnittszuschlägen. Wurden weniger Kosten verrechnet als angefallen, liegt eine Unterdeckung vor, im umgekehrten Fall eine Überdeckung."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Plankostenrechnung: Abweichungen",
+    "back": "Verbrauchsabweichung: Istkosten minus Sollkosten. Beschäftigungsabweichung: Sollkosten minus verrechnete Plankosten."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Prozesskostenrechnung",
+    "back": "Verrechnet Gemeinkosten indirekter Bereiche über Prozesse und Kostentreiber (zum Beispiel Zahl der Bestellungen) statt über Zuschlagssätze."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Target Costing",
+    "back": "Zielkostenrechnung: Aus dem erzielbaren Marktpreis minus Zielgewinn werden die zulässigen Kosten abgeleitet, die das Produkt höchstens verursachen darf."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Gesamtkosten- und Umsatzkostenverfahren",
+    "back": "Gesamtkostenverfahren gliedert die Aufwendungen nach Arten mit Bestandsveränderung. Umsatzkostenverfahren gliedert nach Funktionsbereichen. Das Ergebnis ist gleich."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Betriebsergebnis",
+    "back": "Leistungen minus Kosten. Das neutrale Ergebnis wird davon getrennt gezeigt, beide zusammen ergeben das Gesamtergebnis."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Materialverbrauch: Verfahren",
+    "back": "Skontrationsmethode (Entnahmescheine), Inventurmethode (Anfang plus Zugang minus Ende) und retrograde Methode (aus der Stückliste)."
+  },
+  {
+    "domain": "kosten_leistungsrechnung",
+    "front": "Fifo und Lifo",
+    "back": "Fifo: Der älteste Zugang wird zuerst verbraucht. Lifo: Der jüngste Zugang wird zuerst verbraucht. Beide bewerten den Verbrauch mit Anschaffungspreisen verschiedener Zeitpunkte."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Formel: Stückdeckungsbeitrag",
+    "back": "Nettoverkaufspreis minus variable Stückkosten. Er zeigt, wie viel jedes verkaufte Stück zur Deckung der Fixkosten und zum Gewinn beiträgt."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Formel: Break-even-Menge",
+    "back": "Fixkosten geteilt durch den Stückdeckungsbeitrag. Das Ergebnis wird auf ganze Stück aufgerundet."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Formel: Break-even-Umsatz",
+    "back": "Fixkosten geteilt durch die DB-Quote. Alternativ Break-even-Menge mal Verkaufspreis."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Was ist die DB-Quote?",
+    "back": "Deckungsbeitrag geteilt durch Umsatz, meist in Prozent. Sie gibt an, welcher Anteil jedes Umsatz-Euros nach Abzug der variablen Kosten übrig bleibt."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Wie wird die Menge für einen Zielgewinn berechnet?",
+    "back": "Fixkosten plus Zielgewinn, geteilt durch den Stückdeckungsbeitrag."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Sicherheitsabstand",
+    "back": "(Istmenge minus Break-even-Menge) geteilt durch Istmenge. Er zeigt, wie stark der Absatz sinken darf, bevor Verlust entsteht."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Kurzfristige Preisuntergrenze",
+    "back": "Die variablen Stückkosten, sofern Kapazität frei ist und keine Preisgefüge-Schäden drohen. Jeder Preis darüber verbessert das Ergebnis."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Langfristige Preisuntergrenze",
+    "back": "Die Vollkosten je Stück einschließlich kalkulatorischer Zinsen und Abschreibungen. Dauerhaft muss jedes Produkt diese Kosten decken."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Relativer Deckungsbeitrag",
+    "back": "Deckungsbeitrag je Einheit des Engpassfaktors, zum Beispiel je Maschinenstunde. Er bestimmt bei Engpass die Rangfolge der Produkte."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Wann gilt der relative Deckungsbeitrag?",
+    "back": "Wenn eine Ressource knapp ist und mehrere Produkte um sie konkurrieren. Ohne Engpass entscheidet der absolute Stückdeckungsbeitrag."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Vorgehen bei Engpass im Programm",
+    "back": "Produkte nach relativem Deckungsbeitrag ordnen, bis zur Absatzgrenze fertigen, dann das nächste Produkt, bis die Kapazität erschöpft ist."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Zuschlagssatz im BAB",
+    "back": "Gemeinkosten einer Kostenstelle geteilt durch die Zuschlagsgrundlage (zum Beispiel Fertigungslöhne), mal 100 in Prozent."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Herstellkosten",
+    "back": "Materialkosten plus Fertigungskosten (jeweils mit Gemeinkosten). Sie bilden die Basis für Verwaltungs- und Vertriebsgemeinkosten."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Bezugspreis in der Handelskalkulation",
+    "back": "Bareinkaufspreis plus Bezugskosten wie Fracht und Verpackung. Auf den Bezugspreis werden die Handlungskosten zugeschlagen."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Barverkaufspreis",
+    "back": "Selbstkosten plus Gewinnzuschlag. Danach folgen Skonto und Provision zum Zielverkaufspreis und der Rabatt zum Angebotspreis."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Reihenfolge der Handelskalkulation",
+    "back": "Listeneinkaufspreis, Rabatt, Zieleinkaufspreis, Skonto, Bareinkaufspreis, Bezugskosten, Bezugspreis, Handlungskosten, Selbstkosten, Gewinn, Verkaufspreis."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Skonto und Rabatt rückwärts",
+    "back": "Der Preis wird durch (1 minus Prozentsatz) geteilt, nicht mit (1 plus Prozentsatz) multipliziert. Die Prozentsätze beziehen sich auf den höheren Preis."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Kalkulationsfaktor",
+    "back": "Verkaufspreis geteilt durch Bezugspreis. Der Kalkulationszuschlag ist der Faktor minus eins."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Handelsspanne",
+    "back": "(Verkaufspreis minus Bezugspreis) geteilt durch Verkaufspreis. Sie ist auf den Verkaufspreis bezogen, der Zuschlag auf den Bezugspreis."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Einstufige Divisionskalkulation",
+    "back": "Gesamtkosten geteilt durch Menge. Geeignet bei Einproduktfertigung ohne Lagerbestandsveränderung, zum Beispiel beim Wasserwerk."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Äquivalenzzifferrechnung",
+    "back": "Verteilt Kosten auf ähnliche Sorten. Die Mengen werden mit Ziffern in Rechnungseinheiten umgerechnet, die Kosten je Einheit gelten mal Ziffer für jede Sorte."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Streichung einer Sparte",
+    "back": "Eine Sparte mit positivem Deckungsbeitrag wird beibehalten, solange der Deckungsbeitrag höher ist als die durch die Streichung vermeidbaren Fixkosten."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Restgemeinkosten beim Maschinenstundensatz",
+    "back": "Fertigungsgemeinkosten, die nicht maschinenabhängig sind, etwa Lohnnebenkosten oder Meistergehälter, werden weiter als Zuschlag auf die Fertigungslöhne verrechnet."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Kalkulatorische Zinsen auf Anlagen",
+    "back": "Zinssatz mal durchschnittlich gebundenes Kapital, bei linearer Abschreibung die Hälfte von Anschaffungskosten plus Restwert."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Target Costing: Zielkosten",
+    "back": "Marktpreis minus Zielgewinn. Aus der Lücke zu den aktuellen Kosten ergibt sich der Kostensenkungsbedarf."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Mehrstufige Fixkostendeckungsrechnung",
+    "back": "Umsatz minus variable Kosten ergibt DB I, minus erzeugnisfixe Kosten DB II, minus gruppenfixe Kosten DB III, minus Unternehmensfixkosten das Ergebnis."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Vollkosten und Teilkosten im Bestand",
+    "back": "Die Vollkostenrechnung aktiviert Fixkosten im Lager, die Teilkostenrechnung belastet sie sofort. Bei Lageraufbau ist das Vollkostenergebnis höher."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Wirkung einer Preiserhöhung auf die Gewinnschwelle",
+    "back": "Ein höherer Preis erhöht den Stückdeckungsbeitrag und senkt die Break-even-Menge; höhere Fixkosten oder höhere variable Stückkosten erhöhen sie."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Break-even bei mehreren Produkten",
+    "back": "Break-even-Umsatz = Fixkosten geteilt durch die mit den Umsatzanteilen gewichtete durchschnittliche DB-Quote, bei unverändertem Sortimentsmix."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Kritische Menge bei Eigen- oder Fremdbezug",
+    "back": "Fixkosten der Eigenfertigung geteilt durch die Differenz aus Fremdbezugspreis und variablen Eigenkosten. Darüber lohnt Eigenfertigung."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Hoch-Tief-Punkt-Methode",
+    "back": "Variable Stückkosten = Kostendifferenz geteilt durch Mengendifferenz zwischen höchster und niedrigster Beschäftigung. Fixkosten = Gesamtkosten minus variable Kosten."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Operating Leverage",
+    "back": "Gesamtdeckungsbeitrag geteilt durch Betriebsgewinn. Er gibt an, um wie viel Prozent der Gewinn bei 1 % Umsatzänderung schwankt."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Cash-Break-even",
+    "back": "Break-even-Menge ohne nicht auszahlungswirksame Fixkosten wie Abschreibungen. Er zeigt, wann der Betrieb liquide bleibt."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Über- und Unterdeckung",
+    "back": "Verrechnete Normalgemeinkosten minus Istgemeinkosten. Ein positiver Wert heißt Überdeckung, ein negativer Unterdeckung."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Normalkosten",
+    "back": "Durchschnittliche Istkosten mehrerer Perioden. Sie glätten Zufallsschwankungen und liefern stabile Zuschlagssätze."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Entscheidungsrelevante Kosten",
+    "back": "Kosten, die sich durch die Entscheidung ändern. Bereits entstandene und fortlaufende Fixkosten sind nicht relevant."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Opportunitätskosten bei Engpass",
+    "back": "Der entgangene Deckungsbeitrag des Produkts, das durch den Zusatzauftrag verdrängt wird, zum Beispiel Engpassstunden mal relativer DB."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Kostenträgerstückrechnung",
+    "back": "Ermittelt die Selbstkosten und den Preis einer Leistungseinheit. Sie ist die Kalkulation im engeren Sinne."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Vorkalkulation und Nachkalkulation",
+    "back": "Die Vorkalkulation plant die Kosten vor dem Auftrag. Die Nachkalkulation vergleicht danach mit den tatsächlichen Kosten und zeigt Abweichungen."
+  },
+  {
+    "domain": "kalkulation_deckungsbeitrag_breakeven",
+    "front": "Gewinnfunktion bei linearen Kosten",
+    "back": "G(x) = Stückdeckungsbeitrag mal x minus Fixkosten. Die Nullstelle ist die Break-even-Menge."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Steuerschuldner und Steuerträger",
+    "back": "Steuerschuldner ist, wer die Steuer an das Finanzamt abführt; Steuerträger ist, wer sie wirtschaftlich trägt. Bei der Umsatzsteuer trägt der Endverbraucher die Steuer."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Regelsteuersatz und ermäßigter Satz",
+    "back": "19 % und 7 %. Der ermäßigte Satz gilt z. B. für Lebensmittel, Bücher und Zeitungen."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Allphasen-Netto-Umsatzsteuer",
+    "back": "Jede Wirtschaftsstufe versteuert ihren Umsatz, zieht aber die Vorsteuer ab. Belastet wird nur der Mehrwert."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Vorsteuerabzug (§ 15 UStG)",
+    "back": "Voraussetzungen: Rechnung nach § 14 UStG und Verwendung der Leistung für das Unternehmen."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Steuerfreie innergemeinschaftliche Lieferung",
+    "back": "Lieferung an einen Unternehmer mit gültiger USt-IdNr. in einem anderen EU-Staat, Erwerbsbesteuerung dort."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Verlustverrechnung nach § 10d EStG",
+    "back": "Verlustrücktrag ein Jahr, Verlustvortrag unbegrenzt. Beim Vortrag gilt die Mindestbesteuerung: bis 1 Mio. EUR unbeschränkt, darüber nur zu 70 % (für 2024 bis 2027) des übersteigenden Gewinns."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Kleinunternehmer (§ 19 UStG)",
+    "back": "Vorjahresumsatz bis 25.000 EUR und laufendes Jahr bis 100.000 EUR. Keine Umsatzsteuer, kein Vorsteuerabzug."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Kleinbetragsrechnung",
+    "back": "Rechnung bis 250 EUR brutto mit vereinfachten Pflichtangaben."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Voranmeldung Umsatzsteuer",
+    "back": "Abgabe und Zahlung bis zum 10. Tag nach Ablauf des Voranmeldungszeitraums. Dauerfristverlängerung um einen Monat möglich."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Körperschaftsteuer",
+    "back": "15 % auf das zu versteuernde Einkommen von Kapitalgesellschaften, zuzüglich 5,5 % Solidaritätszuschlag darauf."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Gewerbesteuer Berechnung",
+    "back": "Gewerbeertrag (abgerundet, minus Freibetrag) · 3,5 % Messzahl · Hebesatz der Gemeinde."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Gewerbesteuerfreibetrag",
+    "back": "24.500 EUR für Einzelunternehmen und Personengesellschaften, nicht für Kapitalgesellschaften."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Hinzurechnung nach § 8 Nr. 1 GewStG",
+    "back": "Finanzierungsanteile (Zinsen 100 %, Mieten 20 % oder 50 %, Lizenzen 25 %) abzüglich 200.000 EUR Freibetrag, davon 25 %."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Anrechnung der Gewerbesteuer (§ 35 EStG)",
+    "back": "Ermäßigung der Einkommensteuer um das 4,0-fache des Messbetrags, höchstens um die tatsächliche Gewerbesteuer."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Realsteuern",
+    "back": "Grundsteuer und Gewerbesteuer. Sie stehen den Gemeinden zu."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Teileinkünfteverfahren",
+    "back": "Dividenden im Betriebsvermögen sind zu 60 % steuerpflichtig, zugehörige Kosten zu 60 % abziehbar."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Abgeltungsteuer",
+    "back": "25 % zuzüglich Soli (und Kirchensteuer) auf private Kapitalerträge, mit Abzug an der Quelle abgegolten."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Betriebsausgaben (§ 4 Abs. 4 EStG)",
+    "back": "Aufwendungen, die durch den Betrieb veranlasst sind."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Bewirtung Betriebsausgaben",
+    "back": "Bei ordnungsgemäßem Beleg zu 70 % abziehbar, Vorsteuer in voller Höhe."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Geringwertige Wirtschaftsgüter und Sammelposten",
+    "back": "Bis 800 EUR netto Sofortabschreibung, 250 bis 1.000 EUR wahlweise Sammelposten mit Auflösung über 5 Jahre."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Lineare Abschreibung",
+    "back": "Anschaffungskosten durch Nutzungsdauer, im Anschaffungsjahr monatsgenau."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Betriebsvermögensvergleich",
+    "back": "Gewinn = Eigenkapital Ende minus Eigenkapital Anfang + Entnahmen minus Einlagen."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Aufbewahrungsfristen",
+    "back": "8 Jahre für Buchungsbelege, 6 Jahre für Handels- und Geschäftsbriefe, 10 Jahre für Jahresabschlüsse und Bücher."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Einspruchsfrist",
+    "back": "Ein Monat nach Bekanntgabe. Der Bescheid gilt am dritten Tag nach Aufgabe zur Post als bekannt gegeben."
+  },
+  {
+    "domain": "steuern_unternehmen",
+    "front": "Festsetzungsfrist",
+    "back": "Grundsätzlich vier Jahre (§ 169 AO). Bei Leichtfertigkeit fünf, bei Hinterziehung zehn Jahre."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kapitalwert (Net Present Value)",
+    "back": "Summe aller auf den Zeitpunkt null abgezinsten Ein- und Auszahlungen eines Projekts. Positiv bedeutet: Mindestverzinsung erreicht und Zusatzwert geschaffen."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Entscheidungsregel beim Kapitalwert",
+    "back": "Kapitalwert größer oder gleich null: Investition vorteilhaft. Bei mehreren Alternativen gewinnt der höchste positive Kapitalwert."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Formel Kapitalwert bei gleichbleibenden Überschüssen",
+    "back": "C0 = -I0 + Überschuss × Rentenbarwertfaktor + Restwert × Abzinsungsfaktor des letzten Jahres."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Rentenbarwertfaktor",
+    "back": "(1 - (1+i)^-n) / i. Er wandelt eine jährliche, nachschüssige Zahlung über n Jahre in ihren Barwert um."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Wiedergewinnungsfaktor (Annuitätenfaktor)",
+    "back": "i × (1+i)^n / ((1+i)^n - 1). Er verteilt einen Barwert gleichmäßig auf n Jahre."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Abzinsungsfaktor",
+    "back": "1/(1+i)^t. Er rechnet eine Zahlung im Jahr t auf den Zeitpunkt null zurück."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Interner Zinsfuß",
+    "back": "Der Zinssatz, bei dem der Kapitalwert genau null beträgt. Vorteilhaft, wenn er über dem Kalkulationszins liegt."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Interpolation zum internen Zinsfuß",
+    "back": "i* = i1 + (i2 - i1) × C1 / (C1 - C2). C1 und C2 sind die Kapitalwerte bei den beiden Probezinssätzen mit verschiedenem Vorzeichen."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Annuitätenmethode",
+    "back": "Der Kapitalwert wird in gleichbleibende Jahresbeträge umgerechnet. Besonders nützlich bei unterschiedlicher Nutzungsdauer."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Statische Verfahren",
+    "back": "Kostenvergleich, Gewinnvergleich, Rentabilitäts- und Amortisationsrechnung. Sie rechnen mit Durchschnittswerten und ohne Abzinsung."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Dynamische Verfahren",
+    "back": "Kapitalwert, interner Zinsfuß, Annuität, dynamische Amortisation. Sie bewerten Zahlungen nach ihrem Zeitpunkt."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kostenvergleichsrechnung",
+    "back": "Vergleicht die jährlichen Gesamtkosten von Alternativen mit gleicher Leistung. Die kostengünstigere gewinnt."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Bestandteile der jährlichen Anlagenkosten",
+    "back": "Kalkulatorische Abschreibung, kalkulatorische Zinsen, sonstige fixe Kosten und variable Kosten."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kalkulatorische Abschreibung (linear)",
+    "back": "(Anschaffungswert - Restwert) / Nutzungsdauer."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kalkulatorische Zinsen",
+    "back": "Zinssatz × durchschnittlich gebundenes Kapital, bei linearer Abschreibung (Anschaffungswert + Restwert) / 2."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kritische Menge",
+    "back": "Menge, bei der zwei Alternativen gleich hohe Gesamtkosten haben: x = Differenz der Fixkosten / Differenz der variablen Stückkosten."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Welche Anlage unter der kritischen Menge?",
+    "back": "Die mit den geringeren Fixkosten. Darüber ist die mit den niedrigeren variablen Stückkosten günstiger."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Gewinnvergleichsrechnung",
+    "back": "Vergleicht den durchschnittlichen Jahresgewinn (Erlöse minus Kosten) der Alternativen. Nötig bei unterschiedlichen Erlösen."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Rentabilitätsrechnung",
+    "back": "Rentabilität = (Gewinn + kalkulatorische Zinsen) / durchschnittlich gebundenes Kapital. Vorteilhaft bei Erreichen der Zielverzinsung."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Statische Amortisationsrechnung",
+    "back": "Dauer, bis die Rückflüsse die Anschaffungsauszahlung decken: Anschaffung / jährlicher Rückfluss (Gewinn + Abschreibung)."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Schwäche der Amortisationsrechnung",
+    "back": "Sie ignoriert alle Zahlungen nach der Amortisation und misst nur Risiko und Liquidität, nicht den Gesamterfolg."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Dynamische Amortisationsdauer",
+    "back": "Zeit, bis die abgezinsten Rückflüsse zusammen die Anschaffung erreichen. Bei positivem Zins länger als die statische Dauer."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kalkulationszinssatz",
+    "back": "Geforderte Mindestverzinsung aus Kapitalkosten, Alternativanlage und Risikozuschlag."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Opportunitätskosten des Kapitals",
+    "back": "Entgangener Ertrag der besten Alternative. Er begründet die Höhe der Mindestverzinsung."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kritischer Wert",
+    "back": "Wert einer Einflussgröße, bei dem die Entscheidung kippt, etwa kritische Menge, kritischer Preis oder interner Zinsfuß."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Sensitivitätsanalyse",
+    "back": "Untersucht, wie stark sich das Ergebnis ändert, wenn einzelne Eingangsgrößen verändert werden."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Szenarioanalyse",
+    "back": "Rechnet mit mehreren gleichzeitig veränderten Annahmen (optimistisch, wahrscheinlich, pessimistisch) und zeigt die Ergebnisbandbreite."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Nachschüssige Zahlung",
+    "back": "Zahlung am Ende der Periode. Das Standardmodell der Kapitalwertmethode unterstellt Überschüsse am Jahresende."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Liquidationserlös",
+    "back": "Erlös aus dem Verkauf der Anlage am Ende der Nutzungsdauer. Er wird als Einzahlung im letzten Jahr abgezinst."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Einzahlungsüberschuss",
+    "back": "Einzahlungen minus Auszahlungen einer Periode. Abschreibungen und kalkulatorische Kosten gehören nicht dazu."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Ersatzinvestition",
+    "back": "Ersetzt eine vorhandene Anlage durch eine neue. Der Verkaufserlös der Altanlage verringert die Anfangsauszahlung."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Rationalisierungsinvestition",
+    "back": "Senkt Kosten bei gleichem Output, etwa durch Automatisierung."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Erweiterungsinvestition",
+    "back": "Erhöht die Kapazität zusätzlich zu den vorhandenen Anlagen."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Profitability Index",
+    "back": "Kapitalwert (oder Barwert der Überschüsse) je eingesetztem Euro. Er reiht Projekte bei knappem Budget."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Differenzinvestition",
+    "back": "Vergleich zweier ungleich großer Projekte über die zusätzliche Investition. Der Kapitalwert ist hier verlässlicher als der interne Zinsfuß."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Vollständiger Finanzplan (VoFi)",
+    "back": "Bildet alle Zahlungen mit Finanzierung, Steuern und Geldanlage mit eigenen Zinssätzen ab."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Mehrere interne Zinsfüße",
+    "back": "Bei mehrfachem Vorzeichenwechsel der Zahlungsreihe kann es mehrere Nullstellen des Kapitalwerts geben."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Wiederanlageprämisse",
+    "back": "Kapitalwert: Wiederanlage zum Kalkulationszins. Interner Zinsfuß: implizit zum internen Zinsfuß, was weniger realistisch ist."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Ewige Rente",
+    "back": "Barwert = jährliche Zahlung / Zinssatz, bei nachschüssiger Zahlung. Beispiel: 6.000 € bei 4 % ergeben 150.000 €."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Aufzinsung",
+    "back": "Endwert = Anfangskapital × (1+i)^n. Beispiel: 25.000 € bei 4 % über 6 Jahre ergeben etwa 31.633 €."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kapitalrationierung",
+    "back": "Das Budget reicht nicht für alle Projekte mit positivem Kapitalwert. Man wählt nach dem Profitability Index."
+  },
+  {
+    "domain": "investitionsrechnung",
+    "front": "Kritische Absatzmenge für Kapitalwert null",
+    "back": "Nötiger Jahresüberschuss (Annuität der Anschaffung plus Fixauszahlungen) geteilt durch den Deckungsbeitrag je Stück."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Nutzwertanalyse",
+    "back": "Verfahren, das mehrere Alternativen anhand gewichteter, auch nicht monetärer Kriterien vergleicht. Ergebnis ist der Nutzwert je Alternative."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Nutzwert berechnen",
+    "back": "Summe über alle Kriterien aus Gewichtung mal Punktzahl. Die Alternative mit dem höchsten Nutzwert ist die beste."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Gewichtungsfaktoren",
+    "back": "Zeigen die Bedeutung der Kriterien und ergeben zusammen 100 % oder 1. Sie werden vor der Bewertung der Alternativen festgelegt."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Muss-Kriterium (K.-o.-Kriterium)",
+    "back": "Anforderung, die erfüllt sein muss. Alternativen, die sie verfehlen, scheiden aus, auch bei hohem Nutzwert."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Schritte der Nutzwertanalyse",
+    "back": "Ziele und Kriterien festlegen, gewichten, Alternativen bepunkten, Nutzwerte berechnen, Rangfolge bilden, Sensitivität prüfen."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Sensitivitätsanalyse bei der Nutzwertanalyse",
+    "back": "Prüft, ob die Rangfolge bei geänderten Gewichten oder Punkten stabil bleibt. Sie macht knappe Entscheidungen belastbar."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Paarweiser Vergleich",
+    "back": "Jedes Kriterium wird mit jedem anderen verglichen. Der Punkte-Anteil jedes Kriteriums an der Summe ergibt sein Gewicht."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Kosten-Nutzen-Verhältnis",
+    "back": "Nutzwert geteilt durch Kosten (oder umgekehrt). Es zeigt, welche Alternative je Euro mehr Zielerreichung liefert."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Schwäche der Nutzwertanalyse",
+    "back": "Kriterien, Gewichte und Punkte sind subjektive Werturteile. Die Methode macht sie nur transparent."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Technische Nutzungsdauer",
+    "back": "Zeitraum, in dem eine Anlage funktionsfähig betrieben werden kann. Sie ist meist länger als die wirtschaftliche."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Wirtschaftliche Nutzungsdauer",
+    "back": "Zeitraum bis zum Kostenminimum der durchschnittlichen Jahreskosten. Danach lohnt der Ersatz."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Optimaler Ersatzzeitpunkt im Kettenmodell",
+    "back": "Dann, wenn die Kosten des nächsten Jahres über den bisherigen Durchschnittskosten liegen. Die Grenzkosten schneiden dort die Durchschnittskosten."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Jahreskosten einer Anlage",
+    "back": "Abschreibung plus kalkulatorische Zinsen plus Betriebs- und Instandhaltungskosten eines Jahres."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Durchschnittliche Jahreskosten",
+    "back": "Summe der Jahreskosten bis zum Ersatzzeitpunkt, geteilt durch die Anzahl der Nutzungsjahre."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Sunk Costs (versunkene Kosten)",
+    "back": "Bereits angefallene Kosten wie Anschaffungspreis oder Buchwert. Sie sind für Ersatzentscheidungen nicht relevant."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Relevante Größen bei Ersatzentscheidung",
+    "back": "Künftige Zahlungen, Liquidationserlös der alten Anlage, Betriebskosten, Kapazität und Qualität der neuen Anlage."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Kostenvergleich alt gegen neu",
+    "back": "Gesamt- oder Stückkosten beider Anlagen bei gleicher Leistung. Die kritische Menge zeigt, ab wann die neue günstiger ist."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Gewinnvergleich",
+    "back": "Berücksichtigt Erlöse und Mengenunterschiede. Er ist nötig, wenn die Anlagen verschiedene Mengen oder Qualitäten liefern."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Durchschnittliche Kapitalbindung",
+    "back": "Bei linearer Abschreibung (Anschaffungskosten plus Restwert) geteilt durch zwei. Grundlage der kalkulatorischen Zinsen."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Amortisationsdauer bei Ersatz",
+    "back": "Netto-Investition geteilt durch jährliche Kostenersparnis. Kurze Dauer bedeutet geringes Risiko, berücksichtigt aber keine Zeit danach."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Opportunitätskosten der Weiternutzung",
+    "back": "Entgangene Zinsen auf den Liquidationserlös der alten Anlage. Sie gehören in den Kostenvergleich."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Vergleich von Anlagen mit ungleicher Lebensdauer",
+    "back": "Durch Jahreskosten je Anlage oder Wiederholung bis zu einem gemeinsamen Planungshorizont. Gesamtkostensummen sind nicht direkt vergleichbar."
+  },
+  {
+    "domain": "nutzwertanalyse_nutzungsdauer",
+    "front": "Ersatzinvestition: Rationalisierung oder Erweiterung?",
+    "back": "Rationalisierung ersetzt eine Anlage bei gleicher Leistung durch eine günstigere. Erweiterung erhöht die Kapazität und braucht einen Gewinn- statt Kostenvergleich."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Außenfinanzierung",
+    "back": "Kapital kommt von außen: Beteiligungsfinanzierung (Eigentümer) oder Kreditfinanzierung (Gläubiger)."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Innenfinanzierung",
+    "back": "Mittel stammen aus dem Umsatzprozess: Selbstfinanzierung, Abschreibungsrückfluss, Rückstellungen, Vermögensumschichtung."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Offene Selbstfinanzierung",
+    "back": "Gewinne werden ausgewiesen und in Rücklagen eingestellt, statt ausgeschüttet."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Stille Selbstfinanzierung",
+    "back": "Gewinn wird durch Unterbewertung von Aktiva oder Überbewertung von Passiva gemindert, es entstehen stille Reserven."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Kapitalfreisetzungseffekt",
+    "back": "Abschreibungen fließen über die Erlöse zurück und stehen vor dem Ersatzzeitpunkt für neue Investitionen bereit."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Lohmann-Ruchti-Effekt",
+    "back": "Sofortige Wiederanlage der Abschreibungsgegenwerte in gleichartige Anlagen erhöht langfristig die Kapazität."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Covenants",
+    "back": "Vereinbarungen in Kreditverträgen, die den Kreditnehmer auf Kennzahlen oder Verhaltensregeln verpflichten, zum Beispiel eine Mindest-Eigenkapitalquote; bei Verstoß kann die Bank kündigen oder nachverhandeln."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Fristenkongruenz",
+    "back": "Dauer der Kapitalüberlassung und Dauer der Kapitalbindung sollen einander entsprechen."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Anlagendeckung I",
+    "back": "Eigenkapital / Anlagevermögen. Zeigt, wie viel des Anlagevermögens aus Eigenkapital gedeckt ist."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Anlagendeckung II",
+    "back": "(Eigenkapital + langfristiges Fremdkapital) / Anlagevermögen. Soll nach der goldenen Bilanzregel mindestens 100 % betragen."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Bonitätsprüfung und Rating der Bank",
+    "back": "Die Bank beurteilt Kapitalstruktur, Liquidität, Cashflow, Branche und Sicherheiten. Ein schwaches Rating verteuert den Kredit oder verlangt zusätzliche Sicherheiten."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Effektiver Zins bei Skontoverzicht",
+    "back": "Skonto / (100 minus Skonto) · 360 / (Zahlungsziel minus Skontofrist)."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Annuität (Formel)",
+    "back": "A = K · i · (1+i)^n / ((1+i)^n minus 1). Gleichbleibende Rate aus Zins und Tilgung."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Ratendarlehen (Tilgungsdarlehen)",
+    "back": "Gleiche Tilgungsraten, sinkende Zinsen, daher sinkender Kapitaldienst."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Endfälliges Darlehen",
+    "back": "Tilgung in einer Summe am Laufzeitende, bis dahin nur Zinszahlungen."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Forfaitierung",
+    "back": "Ankauf von Forderungen ohne Rückgriff auf den Verkäufer, vor allem im Exportgeschäft; der Käufer übernimmt das Ausfallrisiko und zieht einen Diskont und eine Gebühr ab."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Kontokorrentkredit",
+    "back": "Kurzfristige Kreditlinie für Liquiditätsschwankungen. Flexibel, aber teuer."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Lombardkredit",
+    "back": "Kurzfristiger Kredit gegen Verpfändung beweglicher Sachen oder Wertpapiere."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Avalkredit",
+    "back": "Kreditleihe: Die Bank haftet (z. B. Bürgschaft) gegenüber einem Dritten, ohne Geld auszuzahlen."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Hypothek und Grundschuld",
+    "back": "Beide sind Grundpfandrechte. Die Hypothek ist akzessorisch, die Grundschuld nicht."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Sicherungsübereignung",
+    "back": "Eigentum geht an den Kreditgeber, der Besitz bleibt beim Schuldner."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Selbstschuldnerische Bürgschaft",
+    "back": "Der Bürge verzichtet auf die Einrede der Vorausklage (§ 773 BGB)."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Stille und offene Zession",
+    "back": "Stille Zession: Schuldner wird nicht informiert. Offene Zession: Schuldner wird benachrichtigt und zahlt an den Zessionar."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Echtes und unechtes Factoring",
+    "back": "Beim echten Factoring trägt der Factor das Ausfallrisiko (Delkredere), beim unechten der Verkäufer."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Finanzierungsleasing",
+    "back": "Langfristiger Vertrag mit fester Grundmietzeit, nicht ordentlich kündbar, Amortisation für den Leasinggeber."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Operate Leasing",
+    "back": "Kurzfristig kündbarer Mietvertrag, bei dem der Leasinggeber das Investitionsrisiko trägt."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Sale-and-lease-back",
+    "back": "Verkauf eines Objekts und Rückmiete, um Liquidität und stille Reserven zu realisieren."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Mezzanine-Kapital",
+    "back": "Hybride Finanzierung zwischen Eigen- und Fremdkapital, z. B. Genussrechte, stille Beteiligung, Nachrangdarlehen."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Schuldscheindarlehen",
+    "back": "Individuell vereinbartes, nicht börsengehandeltes Darlehen, meist von Banken oder Versicherungen an Mittelstand und Konzerne."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Kapitalerhöhung gegen Einlagen",
+    "back": "Neue Aktien werden gegen Zahlung ausgegeben, dem Unternehmen fließt Kapital zu (§ 182 AktG)."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Kapitalerhöhung aus Gesellschaftsmitteln",
+    "back": "Umwandlung von Rücklagen in Grundkapital, kein Mittelzufluss (Gratisaktien, § 207 AktG)."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Bezugsrechtswert",
+    "back": "(Altkurs minus Bezugskurs) / (Bezugsverhältnis + 1)."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Liquiditätsgrade 1 bis 3",
+    "back": "1. Grad: liquide Mittel. 2. Grad: plus kurzfristige Forderungen. 3. Grad: plus Vorräte (gesamtes Umlaufvermögen), jeweils bezogen auf kurzfristige Verbindlichkeiten."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Schuldentilgungsdauer",
+    "back": "(Verbindlichkeiten minus liquide Mittel) / Cashflow. Gibt die Jahre bis zur Entschuldung an."
+  },
+  {
+    "domain": "finanzierung_finanzplanung",
+    "front": "Kapitalbindungsdauer",
+    "back": "Lagerdauer + Produktionsdauer + Kundenziel minus Lieferantenziel. Mal Tagesauszahlung ergibt den Kapitalbedarf."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Was sind die vier klassischen Marketinginstrumente?",
+    "back": "Produkt-, Preis-, Distributions- und Kommunikationspolitik (4 Ps: Product, Price, Place, Promotion)."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Primärforschung",
+    "back": "Neue Datenerhebung für den konkreten Zweck, zum Beispiel Befragung, Beobachtung oder Experiment."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Sekundärforschung",
+    "back": "Auswertung bereits vorhandener Daten, etwa Statistiken, Verbandsberichte oder interne Unterlagen (Desk Research)."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Nenne die vier Felder der Ansoff-Matrix.",
+    "back": "Marktdurchdringung, Marktentwicklung, Produktentwicklung und Diversifikation."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Marktentwicklung (Ansoff)",
+    "back": "Bestehende Produkte werden auf neuen Märkten angeboten."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Diversifikation (Ansoff)",
+    "back": "Neue Produkte auf neuen Märkten; die Strategie mit dem höchsten Risiko."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Welche vier Felder hat die BCG-Matrix?",
+    "back": "Stars, Cash Cows, Question Marks und Poor Dogs, geordnet nach Marktwachstum und relativem Marktanteil."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Normstrategie für eine Cash Cow",
+    "back": "Abschöpfen: Überschüsse entnehmen und in Question Marks oder Stars investieren."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Normstrategie für Poor Dogs",
+    "back": "Desinvestition: abstoßen oder einstellen, sofern kein strategischer Grund für den Verbleib besteht."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Skimming-Strategie",
+    "back": "Hoher Einführungspreis, um zahlungskräftige Käufer abzuschöpfen; der Preis wird später gesenkt."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Penetrationsstrategie",
+    "back": "Niedriger Einführungspreis, um schnell große Mengen und hohen Marktanteil zu erreichen."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Räumliche Preisdifferenzierung",
+    "back": "Unterschiedliche Preise für dasselbe Produkt in verschiedenen Absatzgebieten."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Direkter vs. indirekter Absatz",
+    "back": "Direkt: Verkauf ohne selbstständige Zwischenstufe. Indirekt: Verkauf über Handel (Groß- und Einzelhandel)."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Handelsvertreter (§ 84 HGB)",
+    "back": "Selbstständiger Gewerbetreibender, der ständig Geschäfte für ein anderes Unternehmen vermittelt oder in dessen Namen abschließt."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Was bedeutet AIDA?",
+    "back": "Attention, Interest, Desire, Action: Stufen der Werbewirkung von Aufmerksamkeit bis zur Kaufhandlung."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Verkaufsförderung (Sales Promotion)",
+    "back": "Kurzfristige Maßnahmen am Verkaufsort oder beim Handel, zum Beispiel Displays, Schulungen und Aktionen."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Public Relations",
+    "back": "Öffentlichkeitsarbeit zum Aufbau von Vertrauen und Image bei allen Bezugsgruppen."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Dachmarke vs. Einzelmarke",
+    "back": "Dachmarke: alle Produkte unter einer Marke. Einzelmarke: jedes Produkt mit eigenem Markennamen."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Konditionenpolitik",
+    "back": "Gestaltung von Rabatten, Skonti, Liefer- und Zahlungsbedingungen."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Push- und Pull-Strategie",
+    "back": "Push: Ware mit Anreizen in den Handel drücken. Pull: Nachfrage beim Endkunden erzeugen, der den Handel zur Aufnahme zieht."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Marktanteil, Formel",
+    "back": "Eigenes Absatzvolumen geteilt durch Marktvolumen."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Relativer Marktanteil",
+    "back": "Eigener Marktanteil geteilt durch den Marktanteil des größten Wettbewerbers."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Marktsättigungsgrad",
+    "back": "Marktvolumen geteilt durch Marktpotenzial."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Buying Center",
+    "back": "Gruppe von Personen mit unterschiedlichen Rollen, die gemeinsam über einen Kauf im Unternehmen entscheiden."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Key-Account-Management",
+    "back": "Individuelle Betreuung der wichtigsten Großkunden durch feste Ansprechpartner."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Porters generische Strategien",
+    "back": "Kostenführerschaft, Differenzierung und Konzentration auf Schwerpunkte (Nischen)."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "SWOT-Analyse",
+    "back": "Stärken und Schwächen (intern) sowie Chancen und Risiken (extern), gegenübergestellt zur Strategieableitung."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Target Costing, Zielkosten",
+    "back": "Marktpreis minus Zielgewinn; die Kosten werden vom Markt her vorgegeben."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Mehrkanalvertrieb",
+    "back": "Parallele Nutzung mehrerer Vertriebswege, zum Beispiel Außendienst, Online-Shop und Fachhandel. Die Kanäle müssen aufeinander abgestimmt werden."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Anforderungen an die Marktsegmentierung",
+    "back": "Segmente müssen messbar, erreichbar, in sich ähnlich und wirtschaftlich bearbeitbar sein."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "ABC-Kundenanalyse",
+    "back": "Einteilung der Kunden nach Umsatzbedeutung; wenige A-Kunden bringen den größten Umsatzanteil."
+  },
+  {
+    "domain": "marketing_absatz",
+    "front": "Marktpotenzial, Marktvolumen und Absatzvolumen",
+    "back": "Es gilt: Marktpotenzial größer oder gleich Marktvolumen, dieses größer oder gleich dem eigenen Absatzvolumen."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Phasen des Produktlebenszyklus",
+    "back": "Einführung, Wachstum, Reife, Sättigung und Degeneration."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Einführungsphase",
+    "back": "Hohe Entwicklungs- und Werbekosten, niedriger Umsatz, meist negativer Cashflow."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Wachstumsphase",
+    "back": "Stark steigender Umsatz, Gewinnschwelle wird überschritten, Wettbewerber treten ein."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Sättigungsphase",
+    "back": "Stagnierender Umsatz, Verdrängungswettbewerb, Preis- und Margendruck."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Degenerationsphase",
+    "back": "Sinkender Umsatz und Gewinn; Elimination oder Ersatz durch ein Nachfolgeprodukt ist zu prüfen."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Relaunch",
+    "back": "Überarbeitung und Neupositionierung eines Produkts in der Reife- oder Sättigungsphase, um den Lebenszyklus zu verlängern."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Testmarkt",
+    "back": "Test eines Produkts in einer begrenzten Region unter realen Marktbedingungen vor der Einführung im Gesamtmarkt."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Open Innovation",
+    "back": "Externe Partner wie Kunden, Lieferanten und Hochschulen werden gezielt in den Innovationsprozess einbezogen."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Vier Felder der BCG-Matrix",
+    "back": "Stars, Cash Cows, Question Marks und Poor Dogs, gebildet aus Marktwachstum und relativem Marktanteil."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Normstrategie für Cash Cows",
+    "back": "Abschöpfen: Überschüsse nutzen und Investitionen auf das Nötige beschränken."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Ansoff-Matrix",
+    "back": "Vier Wachstumsstrategien: Marktdurchdringung, Marktentwicklung, Produktentwicklung und Diversifikation."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Programmbreite und Programmtiefe",
+    "back": "Breite: Zahl der Produktlinien; Tiefe: Zahl der Varianten je Produktlinie."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Produktinnovation, Variation, Differenzierung",
+    "back": "Neues Produkt; Veränderung eines bestehenden; zusätzliche Varianten im selben Produktfeld."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Kannibalisierungseffekt",
+    "back": "Ein neues Produkt nimmt Absatz von eigenen bestehenden Produkten weg."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Lebenszykluskosten (Life Cycle Costing)",
+    "back": "Summe aller Kosten eines Produkts oder einer Anlage von Entwicklung und Anschaffung über Betrieb und Wartung bis zur Entsorgung."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Erfahrungskurve",
+    "back": "Mit jeder Verdopplung der kumulierten Menge sinken die Stückkosten um einen festen Prozentsatz, typisch 20 bis 30 Prozent."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Stage-Gate-Prozess",
+    "back": "Phasenmodell der Produktentwicklung mit Freigabeentscheidungen an definierten Toren."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Lastenheft und Pflichtenheft",
+    "back": "Das Lastenheft nennt die Anforderungen des Auftraggebers, das Pflichtenheft die Umsetzung durch den Auftragnehmer."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Kano-Modell",
+    "back": "Unterscheidet Basis-, Leistungs- und Begeisterungsmerkmale nach ihrer Wirkung auf die Kundenzufriedenheit."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Quality Function Deployment",
+    "back": "Methode, die Kundenanforderungen mit dem House of Quality in technische Merkmale übersetzt."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Patent: Schutzdauer",
+    "back": "Höchstens 20 Jahre ab Anmeldung."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Gebrauchsmuster: Schutzdauer",
+    "back": "Höchstens 10 Jahre; wird ohne Prüfung auf erfinderischen Schritt eingetragen."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Eingetragene Marke: Schutzdauer",
+    "back": "10 Jahre, beliebig oft um je 10 Jahre verlängerbar."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Diffusion nach Rogers",
+    "back": "Innovatoren 2,5 %, frühe Anwender 13,5 %, frühe Mehrheit 34 %, späte Mehrheit 34 %, Nachzügler 16 %."
+  },
+  {
+    "domain": "produktlebenszyklus_produktplanung",
+    "front": "Produktelimination: Entscheidungsgrundlage",
+    "back": "Wegfallender Deckungsbeitrag im Vergleich zu vermeidbaren Fixkosten sowie Verbundeffekte im Sortiment."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Istkaufmann (§ 1 HGB)",
+    "back": "Wer ein Handelsgewerbe betreibt, also ein Gewerbe, das nach Art und Umfang kaufmännische Einrichtung erfordert."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Kannkaufmann (§ 2 HGB)",
+    "back": "Kleingewerbetreibender, der sich freiwillig ins Handelsregister eintragen lässt; die Eintragung begründet die Kaufmannseigenschaft."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Formkaufmann (§ 6 HGB)",
+    "back": "Kaufmann kraft Rechtsform, zum Beispiel GmbH oder AG."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Kaufmännisches Bestätigungsschreiben",
+    "back": "Schweigen des Empfängers gilt nach Handelsbrauch als Zustimmung, sofern das Schreiben nicht erheblich vom Besprochenen abweicht."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Positive und negative Publizität (§ 15 HGB)",
+    "back": "Positiv: Eingetragenes und Bekanntgemachtes wirkt gegen Dritte. Negativ: Dritte dürfen auf das Schweigen des Registers vertrauen."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Umfang der Prokura (§ 49 HGB)",
+    "back": "Alle gerichtlichen und außergerichtlichen Geschäfte des Handelsgewerbes; Grundstücksveräußerung nur mit besonderer Befugnis."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Wer erteilt Prokura?",
+    "back": "Der Inhaber oder sein gesetzlicher Vertreter, ausdrücklich; die Eintragung ist nur deklaratorisch."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Handlungsvollmacht (§ 54 HGB)",
+    "back": "Vollmacht für Geschäfte, die das Handelsgewerbe üblicherweise mit sich bringt; keine Eintragung im Handelsregister."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Kommissionär (§ 383 HGB)",
+    "back": "Handelt im eigenen Namen für Rechnung eines anderen (Kommittenten)."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Handelsmakler (§ 93 HGB)",
+    "back": "Vermittelt gelegentlich Verträge für wechselnde Auftraggeber, ohne ständig betraut zu sein."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Rügepflicht (§ 377 HGB)",
+    "back": "Beim beidseitigen Handelskauf Ware unverzüglich untersuchen und Mängel unverzüglich rügen, sonst gilt sie als genehmigt."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Fixhandelskauf (§ 376 HGB)",
+    "back": "Lieferzeit ist wesentlich; bei Verzug Rücktritt ohne Nachfristsetzung möglich."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "30-Tage-Regel (§ 286 Abs. 3 BGB)",
+    "back": "Verzug einer Entgeltforderung spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Verzugszinsen (§ 288 BGB)",
+    "back": "9 Prozentpunkte über Basiszinssatz ohne Verbraucher, 5 Prozentpunkte mit Verbraucher; zusätzlich 40 Euro Pauschale."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Regelmäßige Verjährung",
+    "back": "3 Jahre (§ 195 BGB), Beginn mit dem Schluss des Jahres der Entstehung und Kenntnis."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Verjährung von Mängelansprüchen bei beweglichen Sachen",
+    "back": "2 Jahre ab Ablieferung (§ 438 BGB)."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Rangfolge der Mängelrechte",
+    "back": "Zuerst Nacherfüllung; bei Misserfolg Rücktritt, Minderung oder Schadensersatz."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Selbsthilfeverkauf (§ 373 HGB)",
+    "back": "Bei Annahmeverzug darf der Verkäufer die Ware nach Androhung auf Kosten des Käufers versteigern lassen."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Eigentumsvorbehalt (§ 449 BGB)",
+    "back": "Eigentum geht erst mit vollständiger Kaufpreiszahlung über."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Beschaffungsprinzipien Single, Dual und Multiple Sourcing",
+    "back": "Bezug von einem, von zwei oder von mehreren Lieferanten; Abwägung zwischen Konditionen und Abhängigkeit."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Primär-, Sekundär- und Tertiärbedarf",
+    "back": "Primär: Fertigerzeugnisse. Sekundär: Rohstoffe und Teile. Tertiär: Hilfs- und Betriebsstoffe, Verschleißteile."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "ABC-Analyse im Einkauf",
+    "back": "Einteilung nach Wertanteil: A wenige Güter mit hohem Wert, C viele Güter mit geringem Wert."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "XYZ-Analyse",
+    "back": "Einteilung nach Verbrauchsregelmäßigkeit: X konstant, Y schwankend, Z unregelmäßig."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Formel der optimalen Bestellmenge (Andler)",
+    "back": "x = Wurzel aus (2 mal Jahresbedarf mal Bestellkosten) geteilt durch (Einstandspreis mal Lagerhaltungskostensatz)."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Meldebestand",
+    "back": "Tagesverbrauch mal Wiederbeschaffungszeit plus Sicherheitsbestand."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Lagerumschlagshäufigkeit",
+    "back": "Jahresverbrauch geteilt durch durchschnittlichen Lagerbestand."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Durchschnittliche Lagerdauer",
+    "back": "360 Tage geteilt durch Lagerumschlagshäufigkeit."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Einstandspreis",
+    "back": "Bareinkaufspreis (Listenpreis minus Rabatt minus Skonto) plus Bezugskosten."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Bestellpunkt- und Bestellrhythmusverfahren",
+    "back": "Punkt: Bestellung bei Erreichen des Meldebestands. Rhythmus: Bestellung zu festen Zeitpunkten."
+  },
+  {
+    "domain": "beschaffung_materialwirtschaft_recht",
+    "front": "Kanban",
+    "back": "Pull-System nach dem Holprinzip: Nachschub wird durch die verbrauchende Stelle über Karten ausgelöst."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Die 6 R der Logistik",
+    "back": "Richtige Menge, Qualität, Ort, Zeit, Kunde und Kosten."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Stetigförderer",
+    "back": "Fördern kontinuierlich, zum Beispiel Rollenbahn, Gurtband- und Kettenförderer."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Unstetigförderer",
+    "back": "Arbeiten im Arbeitsspiel mit Leerfahrten, zum Beispiel Gabelstapler, Hubwagen und Krane."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "EUR-Flachpalette",
+    "back": "Maße 1.200 mm mal 800 mm. Die Industriepalette misst 1.000 mm mal 1.200 mm."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Andler-Formel",
+    "back": "Optimale Bestellmenge = Wurzel(2 × Jahresbedarf × Bestellkosten / (Preis × Lagerkostensatz))."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Sicherheitsbestand",
+    "back": "Puffer gegen Verbrauchsspitzen und Lieferverzug in der Wiederbeschaffungszeit."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Kommissionierprinzipien",
+    "back": "Person-zur-Ware: Der Kommissionierer geht zu den Lagerplätzen. Ware-zur-Person: Die Technik bringt die Ladehilfsmittel zum festen Arbeitsplatz."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Chaotische Lagerplatzvergabe",
+    "back": "Freie Lagerplätze werden flexibel belegt, der Ort steht in der Lagerverwaltung. Bessere Flächennutzung, aber Software ist nötig."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Servicegrad (Lieferbereitschaft)",
+    "back": "Sofort lieferbare Menge geteilt durch die insgesamt nachgefragte Menge."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "RFID",
+    "back": "Funkbasierte Identifikation: Viele Etiketten lassen sich gleichzeitig und ohne Sichtkontakt auslesen, anders als beim Barcode."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Just-in-Time und Just-in-Sequence",
+    "back": "JIT: Lieferung zum Bedarfszeitpunkt. JIS: zusätzlich in der Einbaureihenfolge."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Cross-Docking",
+    "back": "Umschlag im Verteilzentrum ohne Zwischenlagerung."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "EXW (Ex Works)",
+    "back": "Käufer holt beim Verkäufer ab und trägt von dort Kosten und Gefahr."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "DAP (Delivered at Place)",
+    "back": "Verkäufer trägt Kosten und Gefahr bis zum Bestimmungsort, entladebereit auf dem Transportmittel."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Bullwhip-Effekt",
+    "back": "Kleine Nachfrageschwankungen verstärken sich entlang der Lieferkette zu großen Bestellschwankungen."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "ABC-Analyse",
+    "back": "Einteilung nach Wertanteil: wenige A-Güter tragen den größten Wert, viele C-Güter nur wenig."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Rückwärtslogistik (Reverse Logistics)",
+    "back": "Rückführung von Retouren, Leergut und Altprodukten zur Wiederverwendung, Verwertung oder Entsorgung."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Milkrun",
+    "back": "Feste Sammeltour, auf der ein Fahrzeug mehrere Lieferanten nacheinander anfährt."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "Push- und Pull-Prinzip",
+    "back": "Push: Planung schiebt Material nach Prognose. Pull: Verbrauch zieht Nachschub nach."
+  },
+  {
+    "domain": "logistik_materialfluss",
+    "front": "ADR und CMR",
+    "back": "ADR: Gefahrgut auf der Straße. CMR: Frachtvertrag im internationalen Straßengüterverkehr."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Verschwendungsarten im Lean Management (Muda)",
+    "back": "Zum Beispiel Überproduktion, Wartezeit, Transport, Überbearbeitung, Bestände, unnötige Bewegung und Fehler. Überproduktion gilt als schlimmste Verschwendung."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Nettobedarf",
+    "back": "Bruttobedarf minus Lagerbestand minus offene Bestellungen plus Reservierungen plus Sicherheitsbestand."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Durchlaufzeit: Bestandteile",
+    "back": "Bearbeitungszeit, Rüstzeit, Transportzeit und Liegezeit. Die Liegezeit ist oft der größte Anteil."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Optimale Losgröße (Andler)",
+    "back": "Wurzel aus (2 mal Jahresbedarf mal Rüstkosten je Los) geteilt durch (Herstellkosten je Stück mal Lagerhaltungskostensatz)."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Losgröße: Zielkonflikt",
+    "back": "Große Lose senken Rüstkosten je Stück, erhöhen aber Lagerbestand und Kapitalbindung. Das Optimum liegt, wo beide Kosten gleich hoch sind."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Fertigungstypen nach Menge",
+    "back": "Einzelfertigung (Unikat), Serienfertigung, Sortenfertigung (artverwandte Varianten), Massenfertigung (ein Produkt dauerhaft), Partiefertigung (Charge)."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Werkstattfertigung",
+    "back": "Verrichtungsorientiert: Gleichartige Maschinen stehen zusammen. Flexibel, aber lange Wege, hohe Liegezeiten und Bestände."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Fließfertigung",
+    "back": "Maschinen stehen in der Reihenfolge der Arbeitsgänge, das Werkstück läuft im Takt. Hohe Stückzahl und kurze Durchlaufzeit, aber geringe Flexibilität."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Gruppenfertigung (Fertigungsinsel)",
+    "back": "Ein Team mit verschiedenen Maschinen fertigt eine Teilefamilie weitgehend komplett und trägt Verantwortung für Qualität und Termin."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Baustellenfertigung",
+    "back": "Das große Produkt bleibt am Ort (Schiff, Brücke, Anlage), Material, Maschinen und Arbeiter kommen dorthin."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Taktzeit",
+    "back": "Verfügbare Arbeitszeit geteilt durch die geforderte Stückzahl. Sie bestimmt, in welchem Abstand ein Produkt fertig wird."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Bandwirkungsgrad",
+    "back": "Summe der Arbeitsinhalte geteilt durch Stationszahl mal Taktzeit. Er zeigt, wie gut die Stationen ausgelastet sind."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "SMED (Rüstzeitverkürzung)",
+    "back": "Methode zur drastischen Verkürzung der Rüstzeiten. Kleinere Lose werden wirtschaftlich, die Flexibilität steigt und die Bestände sinken."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Just-in-Time",
+    "back": "Material und Teile treffen genau zum Bedarfszeitpunkt am Verbrauchsort ein. Das minimiert Bestände, verlangt aber zuverlässige Lieferanten."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Kritischer Pfad im Netzplan",
+    "back": "Folge von Vorgängen ohne Pufferzeit. Verzögert sich ein Vorgang darauf, verschiebt sich das gesamte Projektende."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "FAZ, FEZ, SAZ, SEZ",
+    "back": "Frühester und spätester Anfangs- und Endzeitpunkt. FEZ gleich FAZ plus Dauer, der Gesamtpuffer ist SAZ minus FAZ."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Vorwärts- und Rückwärtsterminierung",
+    "back": "Vorwärts: Vom Starttermin zum frühesten Endtermin. Rückwärts: Vom Liefertermin zum spätesten Starttermin."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Kapazitätsauslastung",
+    "back": "Kapazitätsbedarf geteilt durch Kapazitätsangebot (Maschinenzahl mal Zeit mal Verfügbarkeit)."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Engpasstheorie (TOC)",
+    "back": "Der Engpass bestimmt die Leistung des gesamten Systems. Er ist voll auszulasten, alle anderen Stationen richten sich nach ihm."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "KOZ-Regel",
+    "back": "Prioritätsregel mit der kürzesten Operationszeit zuerst. Sie senkt die mittlere Durchlaufzeit, kann aber lange Aufträge verspäten."
+  },
+  {
+    "domain": "produktionsplanung_organisation",
+    "front": "Gesamtanlageneffektivität (OEE)",
+    "back": "Verfügbarkeit mal Leistungsgrad mal Qualitätsrate. Sie misst, wie viel der geplanten Zeit wirklich gute Produkte entstehen."
+  }
+]
